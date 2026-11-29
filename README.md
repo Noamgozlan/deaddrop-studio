@@ -6,6 +6,7 @@
 Research, script, 3D, drawn maps, sound, thumbnails and titles, plus a loop that learns from your own YouTube numbers.
 
 <!-- BADGES -->
+[![tests](https://github.com/Noamgozlan/deaddrop-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/Noamgozlan/deaddrop-studio/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-8b7cf6)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-12121a)](#quick-start)
 [![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-12121a)](#quick-start)
@@ -140,7 +141,7 @@ The guides grew out of the work behind these figures.
 - **3D takes modelling.** The examples use one generic place. Each new location is built for its film.
 - **The score is synthesized,** and thinner than a recorded sample library.
 - **No full-length film has been made with this package yet.**
-- **Rendering has been tested on Windows only.** Reports from macOS and Linux are very welcome.
+- **Rendering has been tested on Windows only.** The automated tests (matching, shot rules, audio mix; no rendering) pass on Windows, macOS and Linux. Rendering reports from macOS and Linux are very welcome.
 
 ## Requirements and costs
 
