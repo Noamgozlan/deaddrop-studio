@@ -1,0 +1,24 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
+  - package-ecosystem: pip
+    directory: "/.github"
+    schedule:
+      interval: monthly
+    groups:
+      test-packages:
+        patterns: ["*"]
+  - package-ecosystem: npm
+    directory: "/plugins/deaddrop-studio/3d"
+    schedule:
+      interval: monthly
+    ignore:
+      # the 3D page accepts only three r186; moving to a new revision is a manual change
+      - dependency-name: three
+        update-types: ["version-update:semver-minor", "version-update:semver-major"]
