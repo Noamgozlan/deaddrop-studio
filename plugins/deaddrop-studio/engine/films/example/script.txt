@@ -1,0 +1,18 @@
+# The example film. The story is fictional: the names, places, the newspaper, the unit and the operation are invented.
+# Every picture is made in code (3D from the plugin's 3d folder). One line = one or more sentences.
+# Holes: [gap <name> <seconds>] is a silence in the narration (a question card, the end).
+Two forty-two in the morning. A single camera in a quiet car park in Vessen locks onto a blue car.
+Inside it, according to the intelligence, sits the man the unit has hunted for six years.
+No name. No face. Not one photograph.
+[gap q 3.2]
+Six years earlier, a small shipment leaves Port Aske and vanishes on the road to Vessen.
+Then the trail goes cold: a rumour, a blurred photograph, at last a car park.
+Every report carries the same nickname. The Chemist.
+The Vessen Ledger said it plainly: no one has ever seen him.
+To take him, the unit needs three things. The place. The man. The moment.
+The place comes first: the same car park, three nights running.
+In the case file, the source is blacked out to this day.
+How many officers were there that night? The two accounts never agree.
+Then, at two forty-two, the blue car comes back.
+This time, everyone sees him.
+[gap end 2.5]

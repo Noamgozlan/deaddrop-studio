@@ -1,0 +1,10 @@
+# pronguard core (niqqud, scoring, guard, scan, build_say). Versions are the ones it was run with.
+# torch: the CPU build is enough (pip install torch --index-url https://download.pytorch.org/whl/cpu)
+numpy==2.5.4
+torch==2.15.0
+transformers==5.22.2
+huggingface_hub==2.4.0
+onnxruntime==1.32.0
+phonikud==0.4.1
+phonikud-onnx==1.0.6
+# also needed on PATH: ffmpeg (audio is decoded through it)

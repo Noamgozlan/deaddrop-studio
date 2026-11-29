@@ -1,0 +1,33 @@
+{
+ "dur": 14,
+ "shots": [
+  {
+   "dev": "evidence",
+   "opt": {
+    "src": "r_clip"
+   },
+   "id": "a",
+   "at": 0
+  },
+  {
+   "dev": "map",
+   "opt": {
+    "geo": "map.json",
+    "from": {
+     "c": [
+      40,
+      0
+     ],
+     "km": 900
+    },
+    "pins": [
+     {
+      "place": "port"
+     }
+    ]
+   },
+   "id": "b",
+   "at": 10
+  }
+ ]
+}

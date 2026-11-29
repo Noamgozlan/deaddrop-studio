@@ -1,0 +1,12 @@
+name: Device, scene or language idea
+description: Something new you want the studio to draw or support
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: {label: The idea, description: What should it show, and in what kind of story}
+    validations: {required: true}
+  - type: checkboxes
+    attributes:
+      label: Help
+      options:
+        - label: I can open a pull request for it

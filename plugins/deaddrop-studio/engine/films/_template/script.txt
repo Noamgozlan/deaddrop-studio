@@ -1,0 +1,7 @@
+# Narration. One line = one or more sentences. Holes: [real <clipId>] plays the clip's own sound, [gap <name> <seconds>] is a
+# silence (a card, the question, the end). Write in the film's language (shots.json "lang": "en" or "he").
+[real coldopen]
+The first sentence of the cold open, inside the moment itself.
+[gap q 3.4]
+The sentence that goes back to the start of the story.
+[gap end 3.5]

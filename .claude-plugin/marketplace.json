@@ -1,0 +1,14 @@
+{
+  "name": "deaddrop-studio",
+  "owner": {
+    "name": "DeadDrop Studio"
+  },
+  "plugins": [
+    {
+      "name": "deaddrop-studio",
+      "source": "./plugins/deaddrop-studio",
+      "description": "Make long-form YouTube documentaries with an AI coding agent: topic research, fact-checked scripts, pronunciation and voice, a code-drawn film engine (English and Hebrew), 3D scenes in Three.js, thumbnails, titles and a data-driven improvement loop."
+    }
+  ],
+  "description": "A documentary production system for Claude Code and other agents that read SKILL.md skills."
+}

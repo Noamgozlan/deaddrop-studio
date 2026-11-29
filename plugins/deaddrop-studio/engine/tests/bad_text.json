@@ -1,0 +1,57 @@
+{
+ "dur": 25,
+ "shots": [
+  {
+   "dev": "feed",
+   "opt": {
+    "src": "k_s_lock"
+   },
+   "id": "a",
+   "at": 0
+  },
+  {
+   "dev": "spine",
+   "id": "b",
+   "at": 5
+  },
+  {
+   "dev": "timeline",
+   "opt": {
+    "events": [
+     {
+      "date": "2019",
+      "label": "א"
+     },
+     {
+      "date": "2020",
+      "label": "ב"
+     }
+    ]
+   },
+   "id": "c",
+   "at": 10
+  },
+  {
+   "dev": "versions",
+   "opt": {
+    "title": "?",
+    "left": {
+     "value": 1
+    },
+    "right": {
+     "value": 2
+    }
+   },
+   "id": "d",
+   "at": 15
+  },
+  {
+   "dev": "feed",
+   "opt": {
+    "src": "k_s_arrive"
+   },
+   "id": "e",
+   "at": 20
+  }
+ ]
+}

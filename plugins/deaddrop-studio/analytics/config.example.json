@@ -1,0 +1,11 @@
+{
+  "_about": "Copy to ~/.deaddrop-studio/youtube/config.json (or anywhere, and point YT_CONFIG at it). Never put it, or your OAuth files, inside this repository. Keys starting with _ are ignored.",
+  "secrets_dir": "~/.deaddrop-studio/youtube",
+  "out_dir": "~/.deaddrop-studio/youtube/out",
+  "since": "2026-01-01",
+  "rivals": ["@example-rival-handle", "UCxxxxxxxxxxxxxxxxxxxxxx", "Example Channel Title"],
+  "gap": { "relevanceLanguage": "en", "regionCode": "US", "videoDuration": "medium" },
+  "films": [
+    { "title_prefix": "The start of one of your video titles", "timeline": "~/films/example-film/timeline.json" }
+  ]
+}

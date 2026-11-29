@@ -1,0 +1,29 @@
+{
+ "dur": 15,
+ "shots": [
+  {
+   "dev": "feed",
+   "opt": {
+    "src": "k_s_lock"
+   },
+   "id": "a",
+   "at": 0
+  },
+  {
+   "dev": "evidence",
+   "opt": {
+    "src": "k_s_day"
+   },
+   "id": "b",
+   "at": 5
+  },
+  {
+   "dev": "evidence",
+   "opt": {
+    "src": "k_s_dusk"
+   },
+   "id": "c",
+   "at": 10
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "dur": 20,
+ "shots": [
+  {
+   "dev": "feed",
+   "opt": {
+    "src": "k_s_lock"
+   },
+   "id": "a",
+   "at": 0
+  },
+  {
+   "dev": "citation",
+   "opt": {
+    "outlet": "יומון",
+    "text": "שורה אחת"
+   },
+   "id": "b",
+   "at": 5
+  },
+  {
+   "dev": "quote",
+   "opt": {
+    "lines": [
+     "א",
+     "ב"
+    ]
+   },
+   "id": "c",
+   "at": 10
+  },
+  {
+   "dev": "feed",
+   "opt": {
+    "src": "k_s_arrive"
+   },
+   "id": "d",
+   "at": 15
+  }
+ ]
+}

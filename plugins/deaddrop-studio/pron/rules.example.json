@@ -1,0 +1,20 @@
+{
+ "_about": "Sample pronguard rules (fictional, for the format only). Copy to <film>/pronguard_rules.json. Keys: 'word' (everywhere), 'word@next' (only when followed by that word), 'chapter:word#n' (the n-th occurrence in one chapter). 'say' is a pointed form or 'ipa:...'; a list accepts every reading in it. 'send' is the spelling given to the voice when it differs from what the guard expects. 'why' is required by convention: the reason or source. Keys starting with _ are ignored.",
+ "דנה": {
+  "say": ["ipa:dana"],
+  "why": "invented name for this example; in a real film: how native news audio says it (native_pick.py)",
+  "send": "דָּנָה"
+ },
+ "ספר@הזה": {
+  "say": "סֵפֶר",
+  "why": "noun 'book' before a demonstrative, not sapar (barber) or safar (counted)"
+ },
+ "intro:בקר#1": {
+  "say": "בֹּקֶר",
+  "why": "morning here, not bakar (cattle) or biker (visited): decided from the sentence"
+ },
+ "נשיא": {
+  "say": ["נָשִׂיא", "נְשִׂיא"],
+  "why": "absolute and construct both occur in this script; accept either, check each in context"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "<TITLE>",
+  "lang": "en",
+  "tail": 3.5,
+  "spine": { "items": [ { "name": "THE PLACE", "named": "the start of the story" } ] },
+  "shots": [
+    { "id": "s01", "dev": "evidence", "at": "@coldopen", "music": "dread", "opt": { "src": "coldopen", "source": "SOURCE", "date": "2025-01-01" } },
+    { "id": "s02", "dev": "feed", "at": "The first sentence", "music": "dread", "opt": { "src": "k_place", "cam": "CAM 1", "state": "TRACKING" } },
+    { "id": "s03", "dev": "title", "at": "@q", "in": "flash", "opt": { "kind": "question", "lines": ["The question", "of the film?"] } },
+    { "id": "s04", "dev": "map", "at": "The sentence that goes back", "in": "dip", "music": "pulse", "opt": { "geo": "map.json", "from": { "c": [0, 0], "km": 800 }, "to": { "c": [0, 0], "km": 400 }, "pins": [] } }
+  ]
+}

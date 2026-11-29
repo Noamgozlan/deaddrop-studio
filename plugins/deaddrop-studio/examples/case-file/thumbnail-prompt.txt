@@ -1,0 +1,37 @@
+YouTube thumbnail, 16:9, 1280x720. A bold documentary-thriller collage: hyper-real, razor sharp, saturated
+teal-and-orange grade, deep blacks, glowing highlights. Three elements only, one clear focal point, readable at phone
+size and on a television. The story is fictional: no real person, place or brand may appear.
+
+REFERENCE IMAGES (upload them with the prompt)
+1. THE PLACE: still-night.jpg (a 3D render of a fictional car park at night, made by this project; free to use).
+   Use it as the model for the scene: rows of parked cars, two street lamps, apartment blocks behind.
+
+ELEMENT 1, THE EMPTY FRAME (left 30% of the frame):
+There is no face. In its place, a thin amber tracking frame: four corner brackets only, about the size of a head
+and shoulders, with nothing inside it but the dark car park. No
+silhouette, no person, no cross-hair, no dot.
+
+ELEMENT 2, THE CAR (centre right, the brightest thing in the image):
+One car in the second row with its headlights on, a warm glow around it, every other car dark. A thick
+hand-drawn red circle rings that car. A thin amber line, like a link drawn on a screen, runs from the tracking frame
+to the circle. Faint surveillance-monitor grain. No people, no fire, no smoke, no weapon.
+
+ELEMENT 3, THE COUNTER (bottom right corner):
+A black counter panel with amber digits reading 02:42 and nothing else.
+Digits stay left to right.
+
+TEXT (top left, the first thing you read):
+The text is English, written left to right. Do not mirror, flip, reverse or invent letters. Render exactly these
+lines and nothing else (about six words in all, counting the label and the counter):
+
+Main title, huge, white #FFFFFF letters with a thick black outline, on a slanted (about -6 degrees) bright red
+#D9162B brush-stroke banner with rough painted edges:  NO FACE.
+Small tag above the banner, black #111111 letters in a small white box tilted the other way:  6 YEARS
+Bottom left corner, small white capitals on a black strip:  FICTIONAL STORY
+
+- Letters, in reading order: NO = N O / FACE. = F A C E and a full stop / 6 YEARS = the digit 6, Y E A R S.
+
+AVOID: any real face or logo, extra words, a question mark, drawn weapons, a target on a person, a city skyline that
+looks like a real city.
+
+FALLBACK: thumbnail.html in this folder draws the same layout in code over the plugin's own 3D still.

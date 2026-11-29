@@ -1,0 +1,12 @@
+name: Something is broken
+description: A render, setup or skill that does not work
+labels: [bug]
+body:
+  - type: textarea
+    attributes: {label: What happened, description: What you ran, what you expected, what you got}
+    validations: {required: true}
+  - type: input
+    attributes: {label: System, placeholder: "Windows 11 / macOS 15 / Ubuntu 24.04, Node version, GPU"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Output of "node setup.mjs --check", description: Remove any keys or personal paths first, render: shell}

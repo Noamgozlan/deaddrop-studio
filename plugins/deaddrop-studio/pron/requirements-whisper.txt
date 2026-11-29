@@ -1,0 +1,5 @@
+# Separate environment for whisper_words.py and footage_words.py (Hebrew Whisper word times).
+faster-whisper==1.2.1
+numpy==2.5.4
+# GPU (optional): CUDA 12 runtime libraries for CTranslate2, e.g. nvidia-cublas-cu12 and nvidia-cudnn-cu12;
+# whisper_words.py falls back to CPU int8 when CUDA fails. Also needs ffmpeg on PATH.

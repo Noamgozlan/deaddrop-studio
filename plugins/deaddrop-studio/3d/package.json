@@ -1,0 +1,10 @@
+{
+  "name": "deaddrop-studio-3d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Film-look three.js pipeline and an example scene, rendered frame by frame by lemo-opuscar's renderer.",
+  "dependencies": {
+    "three": "~0.186.0"
+  }
+}

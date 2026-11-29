@@ -1,0 +1,20 @@
+{
+  "name": "deaddrop-studio",
+  "version": "0.1.0",
+  "description": "Make investigative and history documentaries with an AI coding agent: research, fact-checked script, voice, a code-drawn operator-screen film engine (English and Hebrew), 3D scenes, thumbnails, titles and a data-driven improvement loop.",
+  "author": {
+    "name": "DeadDrop Studio"
+  },
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "documentary",
+    "video",
+    "ai-video",
+    "three.js",
+    "storytelling"
+  ],
+  "icon": "./assets/icon.png",
+  "homepage": "https://github.com/Noamgozlan/deaddrop-studio",
+  "repository": "https://github.com/Noamgozlan/deaddrop-studio"
+}

@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.pyc
+*.cube
+.env
+.secrets/
+*secret*.json
+*token*.json
+*.key
+out/
+*.mp4
+*.wav
+*.mp3

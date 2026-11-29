@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Chemist - thumbnail (fictional example)</title>
+<!--
+  Thumbnail for the fictional example film "The Chemist", drawn in code.
+  Background: the plugin's own 3D still (../../3d/docs/still-night.jpg, rendered by the 3d toolkit).
+  Font: Heebo, bundled with the engine under the SIL Open Font License 1.1 (../../engine/kit/fonts/OFL.txt).
+  Render to PNG (1280x720) with headless Chrome; see README.md in this folder.
+-->
+<style>
+  @font-face { font-family: "Heebo"; font-weight: 800; src: url("../../engine/kit/fonts/heebo-800-la.woff2") format("woff2"); }
+  @font-face { font-family: "Heebo"; font-weight: 700; src: url("../../engine/kit/fonts/heebo-700-la.woff2") format("woff2"); }
+  :root { --amber: #F7A928; --red: #D9162B; --ink: #111111; }
+  html, body { margin: 0; padding: 0; background: #000; }
+  .frame { position: relative; width: 1280px; height: 720px; overflow: hidden; font-family: "Heebo", sans-serif; }
+  .bg { position: absolute; inset: 0; background: url("../../3d/docs/still-night.jpg") center / cover no-repeat;
+        filter: saturate(1.25) contrast(1.12) brightness(0.9); }
+  /* teal shadows, darker toward the text side (left), the lit car stays the brightest thing */
+  .grade { position: absolute; inset: 0;
+           background: linear-gradient(90deg, rgba(0,18,24,0.92) 0%, rgba(0,26,34,0.72) 34%, rgba(0,20,28,0.12) 62%, rgba(0,0,0,0) 100%),
+                       linear-gradient(0deg, rgba(0,10,14,0.55) 0%, rgba(0,0,0,0) 40%); mix-blend-mode: normal; }
+  .glow { position: absolute; left: 735px; top: 270px; width: 150px; height: 120px; border-radius: 50%;
+          background: radial-gradient(closest-side, rgba(255,214,140,0.55), rgba(255,170,60,0)); }
+  /* the empty tracking frame: the man has no face, so the frame stays empty */
+  .track { position: absolute; left: 84px; top: 284px; width: 300px; height: 340px; }
+  .track i { position: absolute; width: 54px; height: 54px; border: 0 solid var(--amber); }
+  .track i:nth-child(1) { left: 0; top: 0; border-left-width: 9px; border-top-width: 9px; }
+  .track i:nth-child(2) { right: 0; top: 0; border-right-width: 9px; border-top-width: 9px; }
+  .track i:nth-child(3) { left: 0; bottom: 0; border-left-width: 9px; border-bottom-width: 9px; }
+  .track i:nth-child(4) { right: 0; bottom: 0; border-right-width: 9px; border-bottom-width: 9px; }
+  .track b { position: absolute; left: 0; right: 0; top: 150px; text-align: center; color: rgba(255,255,255,0.78);
+             font-weight: 700; font-size: 30px; letter-spacing: 6px; }
+  /* red circle on the car with its lights on */
+  .ring { position: absolute; left: 718px; top: 282px; width: 190px; height: 110px; border: 8px solid var(--red);
+          border-radius: 50%; transform: rotate(-6deg); box-shadow: 0 0 18px rgba(225,18,27,0.6); }
+  .link { position: absolute; left: 384px; top: 345px; width: 336px; height: 4px; background: var(--amber);
+          transform-origin: left center; transform: rotate(-1.5deg); opacity: 0.9; }
+  /* title banner */
+  .tag { position: absolute; left: 70px; top: 52px; background: #fff; color: var(--ink); font-weight: 800; font-size: 40px;
+         padding: 2px 18px 0; transform: rotate(3deg); letter-spacing: 1px; }
+  .banner { position: absolute; left: 50px; top: 112px; background: var(--red); color: #fff; font-weight: 800; font-size: 118px;
+            line-height: 1; padding: 10px 34px 4px; transform: rotate(-6deg);
+            -webkit-text-stroke: 4px #000; paint-order: stroke fill; letter-spacing: 2px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.55); clip-path: polygon(1% 6%, 99% 0, 100% 92%, 0 100%); }
+  /* counter inset */
+  .counter { position: absolute; right: 44px; bottom: 40px; background: rgba(8,8,8,0.92); border: 3px solid #333;
+             padding: 10px 22px 8px; text-align: center; }
+  .counter .n { color: var(--amber); font-weight: 800; font-size: 84px; line-height: 0.95; font-variant-numeric: tabular-nums; }
+  .counter .w { color: #ddd; font-weight: 700; font-size: 24px; letter-spacing: 4px; }
+  .fiction { position: absolute; left: 0; bottom: 0; background: rgba(0,0,0,0.75); color: #fff; font-weight: 700; font-size: 20px;
+             letter-spacing: 3px; padding: 8px 16px 6px; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="bg"></div>
+  <div class="grade"></div>
+  <div class="glow"></div>
+  <div class="link"></div>
+  <div class="ring"></div>
+  <div class="track"><i></i><i></i><i></i><i></i></div>
+  <div class="tag">6 YEARS</div>
+  <div class="banner">NO FACE.</div>
+  <div class="counter"><div class="n">02:42</div></div>
+  <div class="fiction">FICTIONAL STORY</div>
+</div>
+</body>
+</html>

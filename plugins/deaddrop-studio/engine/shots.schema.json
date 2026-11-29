@@ -1,0 +1,257 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "film shots.json",
+ "description": "The shot list of one film. tools/build.mjs turns it + script.txt + voice/voice.json into data.json. Device options: kit/registry.mjs (DEV[name].opts) and README.md.",
+ "type": "object",
+ "required": [
+  "shots"
+ ],
+ "properties": {
+  "title": {
+   "type": "string"
+  },
+  "lang": {
+   "type": "string",
+   "examples": ["en", "he"],
+   "description": "the film's language (BCP-47): its built-in words, reading direction (en: left to right, he: right to left, every layout mirrored), narration clock, subtitle length, date and number formats (kit/lang.mjs). Default: he when script.txt has Hebrew letters, else en. Passed to the paid voice"
+  },
+  "fictional": {
+   "type": [
+    "boolean",
+    "string"
+   ],
+   "description": "true (the language's note: FICTIONAL STORY / סיפור בדוי) or your own label: shown on the rail of every shot. Use it for any invented story"
+  },
+  "tail": {
+   "type": "number",
+   "default": 3,
+   "description": "seconds the film runs after the last word"
+  },
+  "dur": {
+   "type": "number",
+   "description": "only for films with no narration: total length"
+  },
+  "subs": {
+   "type": "boolean",
+   "default": true,
+   "description": "burned-in subtitles; always on in this style (false fails the checker, R8)"
+  },
+  "subChars": {
+   "type": "number",
+   "description": "longest subtitle line in characters before a phrase is split into balanced lines (default from the language: en 42, he 46)"
+  },
+  "subfix": {
+   "type": "array",
+   "items": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "minItems": 2,
+    "maxItems": 2
+   },
+   "description": "subtitle rewrites [regex, replacement], e.g. a phonetic spelling the voice needed, back to the real spelling"
+  },
+  "place": {
+   "type": "string",
+   "description": "the place on the rail from the first shot (shots may change it; it carries forward)"
+  },
+  "date": {
+   "type": "string",
+   "description": "the date tile from the first shot (it carries forward and flips when a shot changes it); an ISO date (2025-03-14, 2025-03) is drawn in the film's format"
+  },
+  "music": {
+   "type": "object",
+   "description": "default music situation per kind, e.g. {\"picture\": \"pulse\"}",
+   "additionalProperties": {
+    "enum": [
+     "dread",
+     "pulse",
+     "operation",
+     "fallout",
+     "coda",
+     "none"
+    ]
+   }
+  },
+  "spine": {
+   "type": "object",
+   "description": "the film's conditions: lamps in the top bar and on the spine board. Cues: narration words, \"@hole\" or seconds",
+   "properties": {
+    "label": {
+     "type": "string",
+     "description": "the label before the count in the top bar (default from the language: CONDITIONS / תנאים)"
+    },
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "named"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "named": {
+        "type": [
+         "string",
+         "number"
+        ]
+       },
+       "active": {
+        "type": [
+         "string",
+         "number"
+        ]
+       },
+       "met": {
+        "type": [
+         "string",
+         "number"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "rules": {
+   "type": "object",
+   "description": "checker limits, house defaults: maxUses 2, maxText 2, maxHold 7, realShare 0.05"
+  },
+  "shots": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "dev",
+     "at"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "dev": {
+      "enum": [
+       "feed",
+       "evidence",
+       "map",
+       "wall",
+       "spine",
+       "timeline",
+       "clock",
+       "versions",
+       "orgchart",
+       "citation",
+       "document",
+       "quote",
+       "title"
+      ]
+     },
+     "at": {
+      "description": "the cue: words of a narration sentence (snaps to the sentence's first word; one shot per sentence at most), \"@hole\" or \"@hole+1.5\", or seconds (films with no narration)",
+      "type": [
+       "string",
+       "number"
+      ]
+     },
+     "o": {
+      "type": "number",
+      "description": "offset in seconds added to the cue"
+     },
+     "in": {
+      "description": "the transition INTO this shot (a cut needs a cause on screen)",
+      "oneOf": [
+       {
+        "enum": [
+         "cut",
+         "whip",
+         "flash",
+         "dip"
+        ]
+       },
+       {
+        "type": "object",
+        "properties": {
+         "type": {
+          "enum": [
+           "cut",
+           "whip",
+           "flash",
+           "dip"
+          ]
+         },
+         "dur": {
+          "type": "number"
+         }
+        },
+        "required": [
+         "type"
+        ]
+       }
+      ]
+     },
+     "marks": {
+      "type": "array",
+      "items": {
+       "type": [
+        "string",
+        "number",
+        "null"
+       ]
+      },
+      "description": "word phrases (or local seconds) on which the device's elements land, in order: box i, pin i, row i, X i..."
+     },
+     "music": {
+      "enum": [
+       "dread",
+       "pulse",
+       "operation",
+       "fallout",
+       "coda",
+       "none"
+      ],
+      "description": "the music situation from this shot on (default: pulse)"
+     },
+     "hit": {
+      "type": "boolean",
+      "description": "a reveal on this shot's start: riser, 0.5 s of silence, a hit (default on for title cards with kind question)"
+     },
+     "src": {
+      "type": "string",
+      "description": "the source line in the top bar, e.g. \"ACCORDING TO INTELLIGENCE\""
+     },
+     "credit": {
+      "type": "string",
+      "description": "a source on the rail next to the mark"
+     },
+     "mark": {
+      "description": "the rail's mark; set automatically from the source's kind in the film's language (3d -> RECONSTRUCTION / שחזור, generated -> ILLUSTRATION / המחשה); any other string replaces it; false removes it (fails R6 on reconstructions)",
+      "type": [
+       "string",
+       "boolean"
+      ]
+     },
+     "place": {
+      "type": "string"
+     },
+     "date": {
+      "type": "string",
+      "description": "the rail's date from this shot on; ISO dates are drawn in the film's format"
+     },
+     "rail": {
+      "type": "boolean",
+      "description": "false hides the bottom rail for this shot"
+     },
+     "opt": {
+      "type": "object",
+      "description": "device options (kit/registry.mjs DEV[dev].opts)"
+     }
+    }
+   }
+  }
+ }
+}

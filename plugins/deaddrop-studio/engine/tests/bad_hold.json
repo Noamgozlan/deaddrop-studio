@@ -1,0 +1,35 @@
+{
+ "dur": 22,
+ "shots": [
+  {
+   "dev": "feed",
+   "opt": {
+    "src": "k_s_lock"
+   },
+   "id": "a",
+   "at": 0
+  },
+  {
+   "dev": "versions",
+   "opt": {
+    "title": "?",
+    "left": {
+     "value": 1
+    },
+    "right": {
+     "value": 2
+    }
+   },
+   "id": "b",
+   "at": 5
+  },
+  {
+   "dev": "feed",
+   "opt": {
+    "src": "k_s_arrive"
+   },
+   "id": "c",
+   "at": 17
+  }
+ ]
+}
