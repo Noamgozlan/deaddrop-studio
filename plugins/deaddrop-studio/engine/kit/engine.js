@@ -33,7 +33,7 @@ if (QS.get('audit') === '1') { const F0 = CanvasRenderingContext2D.prototype.fil
 // Heebo only (OFL, kit/fonts/OFL.txt): Hebrew and Latin subsets per weight; 800 is the headline weight
 const FF = [500, 700, 800].flatMap((w) => [[`kit/fonts/heebo-${w}-he.woff2`, w, 'U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F'], [`kit/fonts/heebo-${w}-la.woff2`, w, 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2011-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD']])
 export async function loadFonts() { await Promise.all(FF.map(([u, w, r]) => new FontFace('Heebo', `url(${u})`, { weight: String(w), unicodeRange: r }).load().then((x) => document.fonts.add(x)).catch(() => console.warn('font', u)))) }
-export const RTL = /[֐-ࣿיִ-﷿ﹰ-﻿]/
+export const RTL = /[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/
 export const isRtl = (s) => RTL.test(String(s))
 // ---------------------------------------------------------------- maths
 export const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, u) => a + (b - a) * u

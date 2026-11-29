@@ -83,6 +83,11 @@ ok(Object.values(LANGS).every((l) => Object.keys(l.t).sort().join(',') === keys 
 ok(fmtDate('2025-03-14', langOf('en')) === '14 MAR 2025' && fmtDate('2019-04', langOf('en')) === 'APR 2019' && fmtDate('2025-03-14', langOf('he')) === '14.03.2025' && fmtDate('14.03.2025', langOf('en')) === '14.03.2025', 'lang: ISO dates in each language; other dates as written')
 ok(langOf('en').num(12500) === '12,500' && langOf('he').num(12500) === '12500' && langOf('en-GB') === LANGS.en && langOf('xx') === LANGS.en, 'lang: numbers per language; region tags and unknown tags')
 ok(detectLang({}, 'שלום') === 'he' && detectLang({}, 'hello') === 'en' && detectLang({ lang: 'he' }, 'hello') === 'he', 'lang: detection from the script, "lang" wins')
+// the text direction pattern lives in kit/engine.js (a browser module), so it is read from the source line. It must stay written
+// with \u escapes: a literal presentation-form letter can be split by Unicode normalisation, which turned punctuation right-to-left.
+const rtlLine = readFileSync(join(R, 'kit', 'engine.js'), 'utf8').split(/\r?\n/).find((l) => l.startsWith('export const RTL = '))
+const RTL = new RegExp(rtlLine.slice(rtlLine.indexOf('/') + 1, rtlLine.lastIndexOf('/')))
+ok(['it’s', 'then…', 'A — B', '“Quoted”', '€5', '東京', 'plain'].every((s) => !RTL.test(s)) && ['שלום', 'ال', 'שׁ'].every((s) => RTL.test(s)), 'direction: typographic punctuation stays left-to-right; Hebrew and Arabic are right-to-left')
 
 // ---------------------------------------------------------------- 3. checker on both example films + bad fixtures
 const copyFilm = (name) => { const d = join(T, name); rmSync(d, { recursive: true, force: true }); const src = join(R, 'films', name)
